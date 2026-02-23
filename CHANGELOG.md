@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.40
+
+### Bug Fixes
+
+- **Forward-compatible message parsing**: Unknown CLI message types (e.g., `rate_limit_event` from CLI v2.1.45+) are now silently skipped instead of crashing the session with `MessageParseError`. This makes the SDK resilient to new message types introduced in future CLI versions (#598)
+
 ## 0.1.39
 
 ### Internal/Other Changes
